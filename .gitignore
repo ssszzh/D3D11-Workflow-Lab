@@ -1,0 +1,17 @@
+/build/
+/.vs/
+/out/
+/.tools/
+/.private/
+*.user
+*.suo
+
+# Local media and captures must never be committed accidentally.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.yuv
+*.nv12
+*.pix3

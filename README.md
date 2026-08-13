@@ -256,6 +256,8 @@ cmake --build build --config Debug
 - [ ] 深度/混合/MSAA，以及 D3D12 Resource Barrier/Fence 实验。
 - [ ] 安装包、版本信息和 Windows/GPU/DPI 自动化回归矩阵。
 
-## 许可说明
+## 许可证
 
-本项目暂未附带开源许可证。仓库公开可见不等于授予复制、修改或分发权利。
+Copyright 2026 Zhihao Su
+
+本项目采用 [Apache License 2.0](LICENSE) 开源许可证。你可以在遵守许可证条款的前提下使用、修改和分发本项目。
